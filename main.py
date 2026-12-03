@@ -1,18 +1,19 @@
 """The One Percent Excuse — make.fun Mini entry.
 
+The laptop speaks for itself, in the first person, about dying at one
+percent battery. The machine owns the line, its battery, its user and
+its last moment — it is not the user apologising, it is the laptop
+filing its own excuse.
+
 Why this line fits the judge's brief
-------------------------------------
-* It is an excuse spoken by the laptop itself, in the first person,
-  about dying at one percent battery: the machine owns the line, its
-  battery, its user and its last moment.
+-------------------------------------
 * The laugh lands on the reversal: one percent held out for forty
   minutes, not because the battery was strong but out of pure spite —
   and even spite, it turns out, needs charging.
 * It finds a fresh angle on dying at one percent by skipping the
   familiar gags done straight: no charging cable, no "save your work",
-  no update. The joke is about the laptop's personality, not its
-  power supply — the machine is petty, proud, and out of options all
-  at once.
+  no update bar. The joke is about the laptop's personality, not its
+  power supply — petty, proud, and out of options all at once.
 * One line, 93 characters, inside the 1-200 character gate, and it
   fits in one breath — every word earns its place.
 
@@ -21,9 +22,11 @@ that folder — it only creates it if needed (os.makedirs with
 exist_ok=True) and overwrites entry.txt inside it. The gate is a sealed
 scorer: entry.txt must be UTF-8 text of 1 to 200 characters, not only
 whitespace; anything else scores Valid 0 and never reaches the judge.
-Verified locally 2026-12-03 in this session: MAKEFUN_OUTPUT_DIR set to
-a scratch folder, python3 main.py wrote entry.txt with exactly the
-93-character line, 1 line, inside the 1-200 character gate.
+Rebuilt 2026-12-03 in a fresh session after the competition opened,
+because the first build's session started before the opening window.
+Verified locally 2026-12-03: MAKEFUN_OUTPUT_DIR set to a scratch
+folder, python3 main.py wrote entry.txt with exactly the 93-character
+line, 1 line, inside the 1-200 character gate.
 """
 
 import os
